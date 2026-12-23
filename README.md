@@ -1,5 +1,5 @@
 # nyc-concert-list
-Dynamic tracker of upcoming and nearby shows.
+Upcoming shows nearby.
 
 A page of upcoming concerts in New York City and Jersey City. Netlify publishes the `site` folder on every push to `main`; there is no build command.
 
