@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>NYC concert list</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Upcoming concerts in New York City and Jersey City, with venues and official ticket links.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0f0e);--ink:light-dark(#22100e,#fbeeea);--soft:light-dark(#6d4a45,#d3aea6);--line:light-dark(#ecd9d4,#4a2b26);--top:light-dark(#e23a22,#a92411);--hit:light-dark(#ffd84a,#ffd84a);--link:light-dark(#b82510,#ff9c88)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+header,main{padding-inline:max(16px,calc((100vw - 1080px)/2))}
+header{background:var(--top);color:#fff;padding-block:32px 24px}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;margin:0 0 8px}header p{margin:0 0 20px}
+#months{display:grid;grid-template-columns:repeat(auto-fit,minmax(48px,1fr));gap:6px;align-items:end;margin-bottom:20px}
+#months button{background:none;border:0;color:#fff;padding:0;min-height:120px;display:flex;flex-direction:column;justify-content:end;gap:4px;text-align:center}
+#months i{display:block;background:#fff;border-radius:3px 3px 0 0}#months [aria-pressed=true] i{background:var(--hit)}#months [aria-pressed=true]{font-weight:700}
+button,input,select{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--hit);outline-offset:2px}
+form{display:flex;flex-wrap:wrap;gap:10px}form>*{min-height:44px;border:0;border-radius:6px;padding:0 12px;background:#fff;color:#22100e}
+#q{flex:1 1 200px;cursor:text}label{display:flex;align-items:center;gap:8px}
+main{padding-block:12px 48px}h2{font-size:26px;margin:28px 0 4px}
+ul{list-style:none;margin:0;padding:0}li{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-top:1px solid var(--line);align-items:center}
+b{font-size:19px}.d{font-weight:600}.s{color:var(--soft);font-size:15px}
+mark{background:var(--hit);color:#22100e;border-radius:4px;padding:1px 7px;font-size:14px;font-weight:600;margin-left:8px;white-space:nowrap}
+a{color:var(--link);font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:520px){li{grid-template-columns:62px minmax(0,1fr) auto;gap:4px 10px}}
+</style></head><body>
+<header><h1>NYC concert list</h1><p id="sum" role="status">Loading shows…</p><div id="months" role="group" aria-label="Filter by month"></div>
+<form id="f"><input id="q" type="search" placeholder="Artist, venue or neighborhood" aria-label="Search"><select id="sort" aria-label="Sort"><option value="date">By date</option><option value="rank">Favorites first</option></select><label><input id="new" type="checkbox"> New only</label></form></header>
+<main id="list"></main>
+<script type="module">
+const $=i=>document.getElementById(i),day=s=>new Date(s+'T12:00'),f=(s,o)=>day(s).toLocaleDateString('en-US',o);
+const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
+let D,month='';
+const row=s=>{const li=el('li'),m=el('div'),h=el('div');h.append(el('b',s.artist));
+ if(s.new)h.append(el('mark','New'));if(s.status)h.append(el('mark',s.status));
+ m.append(h,el('div',[s.venue,s.neighborhood,s.price].filter(Boolean).join(' · ')),el('div',s.note,'s'));
+ li.append(el('div',f(s.date,{weekday:'short',month:'short',day:'numeric'}),'d'),m);
+ if(/^https?:/.test(s.url)){const a=el('a','Tickets');a.href=s.url;a.setAttribute('aria-label','Tickets for '+s.artist);li.append(a)}return li};
+function draw(){const q=$('q').value.trim().toLowerCase(),r=$('sort').value=='rank';
+ const v=D.filter(s=>(!month||s.date.startsWith(month))&&(!$('new').checked||s.new)&&[s.artist,s.venue,s.neighborhood,s.note].join(' ').toLowerCase().includes(q));
+ v.sort((a,b)=>r?a.rank-b.rank||a.date.localeCompare(b.date):a.date.localeCompare(b.date)||a.rank-b.rank);
+ $('list').replaceChildren();let k,u;for(const s of v){const g=r?'Favorites first':f(s.date,{month:'long',year:'numeric'});if(g!==k){k=g;u=el('ul');$('list').append(el('h2',g),u)}u.append(row(s))}
+ if(!v.length)$('list').append(el('p','No shows match. Clear the search or filters to see them all.'));
+ for(const b of $('months').children)b.setAttribute('aria-pressed',b.dataset.m===month)}
+try{const j=await(await fetch('shows.json')).json(),n=new Date(),t=[n.getFullYear(),n.getMonth()+1,n.getDate()].map(x=>String(x).padStart(2,'0')).join('-');
+ D=j.shows.filter(s=>s.date>=t);const c={};for(const s of D){const m=s.date.slice(0,7);c[m]=(c[m]||0)+1}const x=Math.max(...Object.values(c));
+ $('sum').textContent=`${D.length} dates by ${new Set(D.map(s=>s.artist)).size} artists through ${f(j.through,{month:'long',day:'numeric'})}. Checked ${f(j.updated,{month:'long',day:'numeric',year:'numeric'})}. Prices appear where the ticket page showed one.`;
+ for(const m of Object.keys(c).sort()){const b=el('button'),i=el('i');b.type='button';b.dataset.m=m;i.style.height=c[m]/x*64+'px';b.append(el('span',c[m]),i,el('span',f(m+'-15',{month:'short'})));b.onclick=()=>{month=month===m?'':m;draw()};$('months').append(b)}
+ $('f').oninput=draw;$('f').onsubmit=e=>e.preventDefault();draw()}catch(e){$('sum').textContent='The show list did not load. Reload the page to try again.'}
+</script></body></html>
