@@ -1,5 +1,6 @@
 # nyc-concert-list
 Upcoming shows nearby: https://nyc-concert-list.netlify.app
+https://nyc-concert-list.netlify.app/
 
 A page of upcoming concerts in New York City and Jersey City. Netlify publishes the `site` folder on every push to `main`; there is no build command.
 
