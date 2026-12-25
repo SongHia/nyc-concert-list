@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-23",
- "through": "2027-05-23",
+ "updated": "2026-12-25",
+ "through": "2027-05-25",
  "shows": [
-  {
-   "artist": "Grandmaster Flash",
-   "date": "2026-12-24",
-   "venue": "The Chocolate Factory",
-   "neighborhood": "Bushwick",
-   "price": "$50",
-   "status": "",
-   "note": "",
-   "new": false,
-   "url": "https://ra.co/events/2600768",
-   "rank": 50
-  },
   {
    "artist": "Matias Aguayo",
    "date": "2026-12-26",
@@ -24,7 +12,7 @@
    "note": "At the Disco Tehran party",
    "new": false,
    "url": "https://www.eventbrite.com/e/disco-tehran-end-of-year-party-tickets-2003976487620",
-   "rank": 74
+   "rank": 73
   },
   {
    "artist": "Popcaan",
@@ -36,7 +24,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/reggae-fest-x-unruly-fest-presents-popcaan-2026",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Popcaan",
@@ -48,7 +36,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/reggae-fest-x-unruly-fest-presents-popcaan-2026",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Beenie Man",
@@ -60,7 +48,7 @@
    "note": "At Hot 97 Winter Fest with Mary J. Blige",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/hot-97-winter-fest-2026",
-   "rank": 54
+   "rank": 53
   },
   {
    "artist": "Steve Aoki",
@@ -72,7 +60,7 @@
    "note": "",
    "new": false,
    "url": "https://taogroup.com/e/marquee-new-york-12-30-26/tickets",
-   "rank": 90
+   "rank": 89
   },
   {
    "artist": "The Rapture",
@@ -107,7 +95,7 @@
    "status": "",
    "note": "",
    "new": false,
-   "url": "https://wl.eventim.us/event/silk-x-whop-nye/713217",
+   "url": "https://wl.seetickets.us/BabysAllRightBrooklyn",
    "rank": 41
   },
   {
@@ -120,7 +108,7 @@
    "note": "New Year's Eve, with The Rapture",
    "new": false,
    "url": "https://dice.fm/event/vv3p3l-xanadu-nyefabulous-apocalypse-ft-the-rapture-live-the-crystal-method-dm-funk-live-sister-zo-more-skate-concert-dance-party-31st-dec-xanadu-new-york-city-tickets",
-   "rank": 71
+   "rank": 70
   },
   {
    "artist": "Chromeo",
@@ -132,7 +120,7 @@
    "note": "DJ set",
    "new": false,
    "url": "https://dice.fm/event/6939o2-new-years-eve-at-the-old-savings-bank-ft-chromeo-dj-set-31st-dec-one-hanson-place-new-york-city-tickets",
-   "rank": 77
+   "rank": 76
   },
   {
    "artist": "Nabihah Iqbal",
@@ -144,7 +132,7 @@
    "note": "DJ set, New Year's Eve party",
    "new": true,
    "url": "https://link.dice.fm/Dd9ffd28913d",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Lil Louis",
@@ -156,7 +144,7 @@
    "note": "",
    "new": false,
    "url": "https://dice.fm/h01675f3ff3a",
-   "rank": 85
+   "rank": 84
   },
   {
    "artist": "Oso Oso",
@@ -180,7 +168,7 @@
    "note": "With an acoustic Oso Oso set",
    "new": false,
    "url": "https://dice.fm/Q6645201f40a",
-   "rank": 94
+   "rank": 93
   },
   {
    "artist": "OLTH",
@@ -192,7 +180,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/00006570DA0CC526",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "ARMNHMR",
@@ -204,7 +192,7 @@
    "note": "Ticket page could not be checked",
    "new": false,
    "url": "https://tickets.taogroup.com/e/marquee-new-york-1-8-27/tickets",
-   "rank": 53
+   "rank": 52
   },
   {
    "artist": "Snowing",
@@ -216,7 +204,7 @@
    "note": "With The World Is a Beautiful Place",
    "new": false,
    "url": "https://dice.fm/u5b11e070fe4",
-   "rank": 89
+   "rank": 88
   },
   {
    "artist": "The World Is a Beautiful Place & I Am No Longer Afraid to Die",
@@ -228,7 +216,7 @@
    "note": "With Snowing",
    "new": false,
    "url": "https://dice.fm/u5b11e070fe4",
-   "rank": 94
+   "rank": 93
   },
   {
    "artist": "Portugal. The Man",
@@ -240,7 +228,7 @@
    "note": "",
    "new": false,
    "url": "https://www.axs.com/events/1676077",
-   "rank": 87
+   "rank": 86
   },
   {
    "artist": "Scott Grooves",
@@ -252,7 +240,7 @@
    "note": "",
    "new": false,
    "url": "https://dice.fm/U4d6f0383ea0",
-   "rank": 88
+   "rank": 87
   },
   {
    "artist": "Bright Eyes",
@@ -312,7 +300,7 @@
    "note": "",
    "new": false,
    "url": "https://dice.fm/D9ec502f3c99",
-   "rank": 51
+   "rank": 50
   },
   {
    "artist": "Bay Faction",
@@ -324,7 +312,7 @@
    "note": "",
    "new": false,
    "url": "https://dice.fm/u34cfde74397",
-   "rank": 75
+   "rank": 74
   },
   {
    "artist": "Mei Semones",
@@ -336,43 +324,43 @@
    "note": "Solo set and signing",
    "new": false,
    "url": "https://dice.fm/event/vv3eov-mei-semones-solo-set-signing-15th-jan-rough-trade-below-new-york-city-tickets",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Nate Mercereau",
    "date": "2027-01-16",
    "venue": "Winter Jazzfest Brooklyn Marathon",
    "neighborhood": "Several Brooklyn venues",
-   "price": "",
+   "price": "$95 night pass",
    "status": "",
    "note": "Arlo Williamsburg, 11:45 PM",
    "new": true,
    "url": "https://www.winterjazzfest.com/wjf-brooklyn-marathon-27",
-   "rank": 56
+   "rank": 55
   },
   {
    "artist": "Gary Bartz",
    "date": "2027-01-16",
    "venue": "Winter Jazzfest Brooklyn Marathon",
    "neighborhood": "Several Brooklyn venues",
-   "price": "",
+   "price": "$95 night pass",
    "status": "",
    "note": "Brooklyn Bowl, 11:15 PM",
    "new": true,
    "url": "https://www.winterjazzfest.com/wjf-brooklyn-marathon-27",
-   "rank": 80
+   "rank": 79
   },
   {
    "artist": "Brandee Younger",
    "date": "2027-01-16",
    "venue": "Winter Jazzfest Brooklyn Marathon",
    "neighborhood": "Several Brooklyn venues",
-   "price": "",
+   "price": "$95 night pass",
    "status": "",
-   "note": "",
+   "note": "Arlo Williamsburg, 10:30 PM",
    "new": false,
    "url": "https://www.winterjazzfest.com/wjf-brooklyn-marathon-27",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "The Messthetics",
@@ -384,7 +372,7 @@
    "note": "",
    "new": false,
    "url": "https://www.winterjazzfest.com/wjf-brooklyn-marathon-27",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "The Blackbyrds",
@@ -396,7 +384,7 @@
    "note": "",
    "new": true,
    "url": "https://www.ticketmaster.com/the-blackbyrds-new-york-new-york-01-18-2027/event/0000657EC8C19E9C",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Titus Andronicus",
@@ -432,7 +420,7 @@
    "note": "Spirits of Coltrane, with Ravi Coltrane",
    "new": false,
    "url": "https://www.winterjazzfest.com/spirits-of-coltrane",
-   "rank": 80
+   "rank": 79
   },
   {
    "artist": "Brandee Younger",
@@ -444,7 +432,7 @@
    "note": "",
    "new": false,
    "url": "https://www.winterjazzfest.com/spirits-of-coltrane",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Puzzle",
@@ -468,7 +456,7 @@
    "note": "",
    "new": true,
    "url": "https://lincolncenter.org/series/lincoln-center-presents/joe-bataan-2-590",
-   "rank": 64
+   "rank": 63
   },
   {
    "artist": "Shabazz Palaces",
@@ -480,7 +468,7 @@
    "note": "",
    "new": false,
    "url": "https://www.eventbrite.com/e/shabazz-palaces-tickets-2006350876481",
-   "rank": 70
+   "rank": 69
   },
   {
    "artist": "Fatboy Slim",
@@ -564,7 +552,7 @@
    "note": "",
    "new": true,
    "url": "https://dice.fm/event/eko3wy-night-day-drumcell-julia-govor-truncate-umfang-vril-live-29th-jan-signal-new-york-city-tickets",
-   "rank": 97
+   "rank": 96
   },
   {
    "artist": "Pageninetynine",
@@ -576,7 +564,7 @@
    "note": "",
    "new": false,
    "url": "https://kydlabs.com/e/EV9f7659f8-1742-4b49-9977-0ff439f7c162",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Holidays in United States",
@@ -600,7 +588,7 @@
    "note": "",
    "new": false,
    "url": "https://pacha-nyc.com/event/a-trak--friends-05-02-2027",
-   "rank": 58
+   "rank": 57
   },
   {
    "artist": "Terror Jr",
@@ -612,7 +600,7 @@
    "note": "Opening for Marian Hill",
    "new": false,
    "url": "https://www.eventbrite.com/e/marian-hill-act-two-the-tour-tickets-2000481742744",
-   "rank": 92
+   "rank": 91
   },
   {
    "artist": "Céline Dessberg",
@@ -624,7 +612,7 @@
    "note": "",
    "new": false,
    "url": "https://dice.fm/event/l87d3l-minty-boi-presents-celine-dessberg-live-in-new-york-17th-nov-the-sultan-room-new-york-tickets",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Céline Dessberg",
@@ -636,7 +624,7 @@
    "note": "",
    "new": false,
    "url": "https://dice.fm/event/6af4e78d5aa74e0001e157ec",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Sō Percussion",
@@ -648,7 +636,7 @@
    "note": "With Helado Negro",
    "new": false,
    "url": "https://kydlabs.com/e/EV26e2676c-82c2-49de-95ee-228587daf099",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Bad Suns",
@@ -660,7 +648,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/0000652AD7EAC410",
-   "rank": 73
+   "rank": 72
   },
   {
    "artist": "Ibeyi",
@@ -720,7 +708,7 @@
    "note": "",
    "new": false,
    "url": "https://dice.fm/q4878a38337f",
-   "rank": 93
+   "rank": 92
   },
   {
    "artist": "Olivia Rodrigo",
@@ -732,18 +720,18 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Modeselektor",
    "date": "2027-02-12",
    "venue": "314 Scholes",
    "neighborhood": "East Williamsburg",
-   "price": "",
+   "price": "$30",
    "status": "",
    "note": "",
    "new": false,
-   "url": "https://dice.fm/event/bbqoak-modeselektor-12th-feb-314-scholes-street-new-york-city-tickets",
+   "url": "https://tickets.venuepilot.com/e/modeselektor-2027-02-12-314-scholes-brooklyn-1ef05c",
    "rank": 8
   },
   {
@@ -780,7 +768,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "J.Period",
@@ -792,7 +780,7 @@
    "note": "DJ set",
    "new": true,
    "url": "https://lincolncenter.org/series/lincoln-center-presents/fly-love-songs-754",
-   "rank": 63
+   "rank": 62
   },
   {
    "artist": "Godspeed You! Black Emperor",
@@ -804,7 +792,7 @@
    "note": "Maximum Sound Festival",
    "new": true,
    "url": "https://powerhousearts.org/tickets/book?EventInstanceId=32801",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Godspeed You! Black Emperor",
@@ -816,7 +804,7 @@
    "note": "Maximum Sound Festival",
    "new": true,
    "url": "https://powerhousearts.org/tickets/book?EventInstanceId=33001",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Olivia Rodrigo",
@@ -828,7 +816,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Olivia Rodrigo",
@@ -840,7 +828,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Brothertiger",
@@ -852,7 +840,7 @@
    "note": "At Capyac's residency",
    "new": false,
    "url": "https://www.ticketweb.com/event/capyac-nyc-residency-night-3-night-club-101-tickets/14312334",
-   "rank": 76
+   "rank": 75
   },
   {
    "artist": "Purity Ring",
@@ -864,7 +852,7 @@
    "note": "DJ set, 10:30 PM",
    "new": false,
    "url": "https://www.eventbrite.com/e/purity-ring-dj-set-tickets-2004684165303",
-   "rank": 67
+   "rank": 66
   },
   {
    "artist": "Die Spitz",
@@ -876,7 +864,7 @@
    "note": "",
    "new": false,
    "url": "https://www.axs.com/events/1398148/die-spitz-tickets",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Olivia Rodrigo",
@@ -888,7 +876,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "St. Vincent",
@@ -912,7 +900,7 @@
    "note": "",
    "new": false,
    "url": "https://www.eventbrite.com/e/elsewhere-x-h0l0-jacques-greene-h0l0-tickets-2004252800078",
-   "rank": 81
+   "rank": 80
   },
   {
    "artist": "Major Lazer",
@@ -924,7 +912,7 @@
    "note": "",
    "new": false,
    "url": "https://pacha-nyc.com/event/major-lazer-soundsystem-20-02-2027",
-   "rank": 86
+   "rank": 85
   },
   {
    "artist": "strongboi",
@@ -936,7 +924,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/000064C4D092993C",
-   "rank": 91
+   "rank": 90
   },
   {
    "artist": "Olivia Rodrigo",
@@ -948,7 +936,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Remo Drive",
@@ -960,7 +948,7 @@
    "note": "Two-piece tour",
    "new": false,
    "url": "https://www.ticketmaster.com/event/00006592B2FB9951",
-   "rank": 68
+   "rank": 67
   },
   {
    "artist": "Keyshia Cole",
@@ -972,7 +960,7 @@
    "note": "",
    "new": false,
    "url": "https://www.atgtickets.com/events/keyshia-cole/kings-theatre-brooklyn/",
-   "rank": 82
+   "rank": 81
   },
   {
    "artist": "quickly, quickly",
@@ -1008,7 +996,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Thao",
@@ -1044,7 +1032,7 @@
    "note": "With Hinako Omori",
    "new": true,
    "url": "https://dice.fm/event/2ol37m-reflections-roger-eno-hinako-omori-24th-feb-st-ann-the-holy-trinity-new-york-city-tickets",
-   "rank": 57
+   "rank": 56
   },
   {
    "artist": "Olivia Rodrigo",
@@ -1056,7 +1044,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Esperanza Spalding",
@@ -1069,6 +1057,18 @@
    "new": false,
    "url": "https://www.ticketweb.com/event/esperanza-spalding-residency-blue-note-jazz-club-tickets/15108403",
    "rank": 27
+  },
+  {
+   "artist": "Kaki King",
+   "date": "2027-02-26",
+   "venue": "Lincoln Center",
+   "neighborhood": "Lincoln Square",
+   "price": "Choose what you pay",
+   "status": "",
+   "note": "BUGS, with Glitch",
+   "new": true,
+   "url": "https://www.lincolncenter.org/series/lincoln-center-presents/kaki-king-andamp-glitch-present-bugs-24",
+   "rank": 2
   },
   {
    "artist": "Esperanza Spalding",
@@ -1092,7 +1092,19 @@
    "note": "Live set",
    "new": false,
    "url": "https://kyd.to/XI9vhxkC",
-   "rank": 69
+   "rank": 68
+  },
+  {
+   "artist": "Kaki King",
+   "date": "2027-02-27",
+   "venue": "Lincoln Center",
+   "neighborhood": "Lincoln Square",
+   "price": "Choose what you pay",
+   "status": "",
+   "note": "BUGS, with Glitch",
+   "new": true,
+   "url": "https://www.lincolncenter.org/series/lincoln-center-presents/kaki-king-andamp-glitch-present-bugs-24",
+   "rank": 2
   },
   {
    "artist": "Esperanza Spalding",
@@ -1116,14 +1128,14 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Kaki King",
    "date": "2027-02-28",
    "venue": "Lincoln Center",
    "neighborhood": "Lincoln Square",
-   "price": "",
+   "price": "Choose what you pay",
    "status": "",
    "note": "BUGS, with Glitch",
    "new": false,
@@ -1164,7 +1176,7 @@
    "note": "",
    "new": false,
    "url": "https://www.eventbrite.com/e/lpr-presents-jungle-brothers-tickets-2006656641031",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Olivia Rodrigo",
@@ -1176,7 +1188,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Death From Above 1979",
@@ -1248,7 +1260,7 @@
    "note": "",
    "new": false,
    "url": "https://www.axs.com/events/1636863",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Petit Biscuit",
@@ -1260,7 +1272,7 @@
    "note": "DJ set, 10:30 PM",
    "new": false,
    "url": "https://www.axs.com/events/1751299/petit-biscuit-tickets",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Yo-Yo Ma",
@@ -1272,7 +1284,7 @@
    "note": "",
    "new": true,
    "url": "https://www.ticketmaster.com/yoyo-ma-dear-fellow-humans-new-york-new-york-03-08-2027/event/3C006573BCE24964",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Pamela Z",
@@ -1284,7 +1296,7 @@
    "note": "With Joan La Barbara and Meredith Monk",
    "new": false,
    "url": "https://ci.ovationtix.com/36368/production/1296181",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Arto Lindsay",
@@ -1308,7 +1320,7 @@
    "note": "",
    "new": false,
    "url": "https://www.eventim.us/event/superchunk-tanner-york/711419",
-   "rank": 52
+   "rank": 51
   },
   {
    "artist": "Talib Kweli",
@@ -1344,7 +1356,7 @@
    "note": "Unplugged",
    "new": false,
    "url": "https://www.ticketmaster.com/event/00006566BA9CD204",
-   "rank": 60
+   "rank": 59
   },
   {
    "artist": "Land of Talk",
@@ -1356,7 +1368,7 @@
    "note": "With SOAK",
    "new": false,
    "url": "https://kyd.to/xlttvwh8",
-   "rank": 84
+   "rank": 83
   },
   {
    "artist": "Gorilla Biscuits",
@@ -1368,7 +1380,7 @@
    "note": "With Terror and Negative Approach",
    "new": false,
    "url": "https://www.ticketmaster.com/event/000065831F86E75C",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Caroline Rose",
@@ -1380,7 +1392,7 @@
    "note": "",
    "new": false,
    "url": "https://www.axs.com/events/1666093",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Yasuaki Shimizu",
@@ -1392,7 +1404,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/03006588C27124F1",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "This Is the Kit",
@@ -1404,7 +1416,7 @@
    "note": "",
    "new": false,
    "url": "https://kyd.to/K2kJiLYJ",
-   "rank": 95
+   "rank": 94
   },
   {
    "artist": "Kumo 99",
@@ -1416,7 +1428,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/00006582D4B816D4",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Mandy, Indiana",
@@ -1428,7 +1440,7 @@
    "note": "",
    "new": false,
    "url": "https://venuepilot.com/e/mandy-indiana-2027-03-26-market-hotel-1140-myrtle-ave-brooklyn-nyc-ny-bushwick-brooklyn-new-york-city-6aa1cb",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Cornelius",
@@ -1440,7 +1452,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/00006550CC73E216",
-   "rank": 3
+   "rank": 4
   },
   {
    "artist": "Todd Rundgren",
@@ -1452,7 +1464,7 @@
    "note": "",
    "new": false,
    "url": "https://tickets.citywinery.com/event/todd-rundgren-damned-if-i-do-tour-nhd9nb",
-   "rank": 96
+   "rank": 95
   },
   {
    "artist": "Todd Rundgren",
@@ -1464,7 +1476,7 @@
    "note": "",
    "new": false,
    "url": "https://tickets.citywinery.com/event/todd-rundgren-damned-if-i-do-tour-jhmn8v",
-   "rank": 96
+   "rank": 95
   },
   {
    "artist": "Sleaford Mods",
@@ -1476,7 +1488,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/00006549AD537728",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Beirut",
@@ -1524,7 +1536,7 @@
    "note": "With the Young New Yorkers' Chorus",
    "new": true,
    "url": "https://dice.fm/event/ekg96y-lambchop-accompanied-by-the-young-new-yorkers-chorus-3rd-apr-new-york-society-for-ethical-culture-new-york-city-tickets",
-   "rank": 83
+   "rank": 82
   },
   {
    "artist": "DOOM REGULATOR",
@@ -1536,7 +1548,7 @@
    "note": "Opening for The Interrupters",
    "new": false,
    "url": "https://www.ticketmaster.com/event/00006531F02CDF6D",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "The Interrupters",
@@ -1548,7 +1560,7 @@
    "note": "With DOOM REGULATOR",
    "new": false,
    "url": "https://www.ticketmaster.com/event/00006531F02CDF6D",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "BODEGA",
@@ -1572,7 +1584,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/calvin-harris-2027",
-   "rank": 55
+   "rank": 54
   },
   {
    "artist": "BODEGA",
@@ -1596,7 +1608,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/calvin-harris-2027",
-   "rank": 55
+   "rank": 54
   },
   {
    "artist": "Calvin Harris",
@@ -1608,7 +1620,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/calvin-harris-2027",
-   "rank": 55
+   "rank": 54
   },
   {
    "artist": "Avishai Cohen",
@@ -1620,7 +1632,7 @@
    "note": "The trumpeter, with Big Vicious",
    "new": true,
    "url": "https://dice.fm/p4829b902173",
-   "rank": 59
+   "rank": 58
   },
   {
    "artist": "HYUKOH",
@@ -1632,7 +1644,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/000065620A5B28E4",
-   "rank": 72
+   "rank": 71
   },
   {
    "artist": "Calvin Harris",
@@ -1644,7 +1656,7 @@
    "note": "",
    "new": false,
    "url": "https://www.barclayscenter.com/events/detail/calvin-harris-2027",
-   "rank": 55
+   "rank": 54
   },
   {
    "artist": "Iceage",
@@ -1656,7 +1668,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/00006506B8306AD4",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Death Cab for Cutie",
@@ -1668,7 +1680,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/3C006530BB8D26A2",
-   "rank": 4
+   "rank": 3
   },
   {
    "artist": "Dr. Dog",
@@ -1680,7 +1692,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/0000656AC86AF0A7",
-   "rank": 62
+   "rank": 61
   },
   {
    "artist": "LEENALCHI",
@@ -1692,7 +1704,7 @@
    "note": "",
    "new": false,
    "url": "https://www.eventbrite.com/e/leenalchi-tickets-1990028695398",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "George Clanton",
@@ -1728,7 +1740,7 @@
    "note": "With the Boston Symphony Orchestra",
    "new": false,
    "url": "https://www.carnegiehall.org/Calendar/2027/04/14/Boston-Symphony-Orchestra-0800PM",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Beck",
@@ -1800,7 +1812,7 @@
    "note": "",
    "new": false,
    "url": "https://dice.fm/r319c125aa20",
-   "rank": 61
+   "rank": 60
   },
   {
    "artist": "Nothing But Thieves",
@@ -1812,7 +1824,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/000064B6B86ED7C4",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Westside Cowboy",
@@ -1824,7 +1836,7 @@
    "note": "",
    "new": false,
    "url": "https://www.axs.com/events/1732020/westside-cowboy-tickets",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Panchiko",
@@ -1848,7 +1860,7 @@
    "note": "",
    "new": false,
    "url": "https://www.axs.com/events/1732040/westside-cowboy-tickets",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Kaki King",
@@ -1879,9 +1891,9 @@
    "date": "2027-04-22",
    "venue": "Le Poisson Rouge",
    "neighborhood": "Greenwich Village",
-   "price": "",
+   "price": "$38.93",
    "status": "",
-   "note": "",
+   "note": "Happy Hollow 20th anniversary, with The Casket Lottery",
    "new": false,
    "url": "https://kydlabs.com/e/EV65d89406-2cb9-402b-b996-9280113b7f20",
    "rank": 17
@@ -1932,7 +1944,7 @@
    "note": "Opening for Dirty Projectors",
    "new": false,
    "url": "https://kyd.to/Wzkr7ema",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Panchiko",
@@ -1956,7 +1968,7 @@
    "note": "",
    "new": false,
    "url": "https://dice.fm/Becc0671d271",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Peel Dream Magazine",
@@ -1968,7 +1980,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/0000656BD8292830",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "El Michels Affair",
@@ -1980,7 +1992,7 @@
    "note": "Opening for Leon Bridges",
    "new": false,
    "url": "https://www.ticketmaster.com/event/3B006546A82E4535",
-   "rank": 79
+   "rank": 78
   },
   {
    "artist": "Leon Bridges",
@@ -1992,7 +2004,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/3B006546A82E4535",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Esperanza Spalding",
@@ -2040,7 +2052,7 @@
    "note": "With James Brandon Lewis",
    "new": false,
    "url": "http://thestonenyc.com/calendar.php?month=6",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Clap Your Hands Say Yeah",
@@ -2076,7 +2088,7 @@
    "note": "",
    "new": false,
    "url": "https://www.ticketmaster.com/event/00006586E6ECDBE6",
-   "rank": 65
+   "rank": 64
   },
   {
    "artist": "Mass of the Fermenting Dregs",
@@ -2088,7 +2100,7 @@
    "note": "",
    "new": false,
    "url": "https://dice.fm/event/k65n9p-lpr-presents-mass-of-the-fermenting-dregs-16th-may-knockdown-center-new-york-tickets",
-   "rank": 98
+   "rank": 97
   },
   {
    "artist": "Circa Survive",
@@ -2100,7 +2112,7 @@
    "note": "",
    "new": false,
    "url": "https://www.axs.com/events/1700612/circa-survive-tickets",
-   "rank": 78
+   "rank": 77
   },
   {
    "artist": "Circa Survive",
@@ -2112,7 +2124,7 @@
    "note": "",
    "new": false,
    "url": "https://www.axs.com/events/1688947/circa-survive-tickets",
-   "rank": 78
+   "rank": 77
   },
   {
    "artist": "Yo La Tengo",
@@ -2136,7 +2148,7 @@
    "note": "With Madness",
    "new": false,
    "url": "https://cityparksfoundation.org/events/madness/",
-   "rank": 66
+   "rank": 65
   },
   {
    "artist": "Madness",
@@ -2148,7 +2160,7 @@
    "note": "With The Mighty Mighty Bosstones",
    "new": true,
    "url": "https://www.ticketmaster.com/madness-new-york-new-york-05-22-2027/event/00006583FC5B72B7",
-   "rank": 98
+   "rank": 97
   }
  ]
 }
